@@ -1,0 +1,107 @@
+* {
+  box-sizing: border-box;
+  font-family: "Comic Neue", "Poppins", sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #bdd5fc, #e6f0ff);
+  min-height: 100vh;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  background: #4ba8ff;
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+#note-input {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 15px;
+  max-width: 500px;
+  margin: 20px auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+#note-input input,
+#note-input textarea,
+#note-input select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+#add-note {
+  padding: 10px;
+  border: none;
+  background: #2c7dff;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+#add-note:hover {
+  background: #1b53fa;
+}
+
+main {
+  padding: 20px;
+}
+
+#notes-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.note {
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  position: relative;
+  word-wrap: break-word;
+}
+
+.note h3 {
+  margin-top: 0;
+  font-size: 18px;
+}
+
+.note .actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.note button {
+  border: none;
+  padding: 6px 8px;
+  margin: 2px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.pin { background: #ffe066; }
+.edit { background: #85e085; }
+.delete { background: #ff8080; }
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}

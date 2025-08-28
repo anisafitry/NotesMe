@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cute Notes ✨</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    
+  <header>
+    <h1>Welcome to Cute Notes ✨</h1>
+  </header>
+
+  <section id="note-input">
+    <input type="text" id="note-title" placeholder="Judul catatan..."/>
+    <textarea id="note-content" placeholder="Tulis catatanmu di sini..."></textarea>
+    <select id="note-category">
+      <option value="note">Catatan</option>
+      <option value="todo">To-Do List</option>
+    </select>
+    <button id="add-note">➕ Tambah</button>
+  </section>
+
+  <main>
+    <h2>📒 Daftar Catatan</h2>
+    <div id="notes-container"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
